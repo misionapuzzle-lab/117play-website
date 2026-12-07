@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-  <title id="title">117Play mobile games logo</title><desc id="desc">A square 117Play logo with colorful geometric game controls.</desc>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202f4a"/><stop offset="1" stop-color="#111c31"/></linearGradient></defs>
-  <rect width="512" height="512" rx="88" fill="url(#bg)"/><rect x="18" y="18" width="476" height="476" rx="72" fill="none" stroke="#fff8e7" stroke-opacity=".22" stroke-width="2"/>
-  <rect x="120" y="82" width="272" height="145" rx="55" fill="#fff8e7" fill-opacity=".045" stroke="#fff8e7" stroke-opacity=".12" stroke-width="2"/>
-  <circle cx="190" cy="132" r="21" fill="#69d6bd"/><rect x="301" y="111" width="42" height="42" rx="12" fill="#ff7868"/>
-  <path d="m190 167 25 43h-50Z" fill="#f6c95f"/><path d="m322 165 25 25-25 25-25-25Z" fill="#f7edcf"/>
-  <text x="256" y="351" text-anchor="middle" fill="#fff8e7" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="800" letter-spacing="-11">117</text>
-  <path d="M139 372h234" stroke="#f6c95f" stroke-width="3" stroke-linecap="round"/><circle cx="127" cy="372" r="5" fill="#ff7868"/><circle cx="385" cy="372" r="5" fill="#69d6bd"/>
-  <text x="256" y="427" text-anchor="middle" fill="#69d6bd" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="16">PLAY</text>
+  <title id="title">117Play game studio monogram</title>
+  <desc id="desc">A minimalist 117 monogram with three small level tiles extending from the seven.</desc>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g fill="none" stroke="#20283a" stroke-width="25" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 184 145 146V365M108 365h76"/>
+    <path d="M222 184 259 146V365M222 365h76"/>
+  </g>
+  <path d="M329 153h96l-67 212" fill="none" stroke="#f2765b" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="338" y="369" width="17" height="17" rx="3" fill="#f2765b"/>
+  <rect x="316" y="390" width="13" height="13" rx="2.5" fill="#f2765b" opacity=".72"/>
+  <rect x="298" y="408" width="10" height="10" rx="2" fill="#f2765b" opacity=".46"/>
 </svg>

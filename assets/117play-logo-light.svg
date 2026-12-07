@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 88" role="img" aria-labelledby="title">
-  <title id="title">117Play</title>
-  <g transform="translate(4 4)"><rect width="80" height="80" rx="20" fill="#f7edcf"/><circle cx="25" cy="25" r="6" fill="#23a98f"/><rect x="50" y="19" width="12" height="12" rx="3" fill="#c94f49"/><path d="m25 43 7 12H18Z" fill="#b78d32"/><path d="m56 40 8 8-8 8-8-8Z" fill="#18243b"/><text x="40" y="71" text-anchor="middle" fill="#18243b" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="-2">117</text></g>
-  <text x="101" y="58" fill="#f7edcf" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" letter-spacing="6">PLAY</text><path d="M103 70h155" stroke="#f6c95f" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 90" role="img" aria-labelledby="title">
+  <title id="title">117Play Mobile Games</title>
+  <svg x="4" y="4" width="80" height="80" viewBox="0 0 512 512"><rect width="512" height="512" fill="#fff"/><g fill="none" stroke="#20283a" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"><path d="M108 184 145 146V365M108 365h76"/><path d="M222 184 259 146V365M222 365h76"/></g><path d="M329 153h96l-67 212" fill="none" stroke="#f2765b" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/><rect x="338" y="369" width="17" height="17" rx="3" fill="#f2765b"/><rect x="316" y="390" width="13" height="13" rx="2.5" fill="#f2765b" opacity=".72"/><rect x="298" y="408" width="10" height="10" rx="2" fill="#f2765b" opacity=".46"/></svg>
+  <text x="105" y="49" fill="#fff8e7" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="4">PLAY</text>
+  <text x="106" y="72" fill="#ddd9cc" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="2.4">MOBILE GAMES</text>
 </svg>
