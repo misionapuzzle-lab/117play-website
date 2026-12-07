@@ -2,6 +2,8 @@
 
 Static company and product website for 117PLAY LIMITED and Postcard Solitaire.
 
+The 117 stamp is a provisional website mark. 117PLAY LIMITED has not selected an official company logo yet. This repository and site are separate from the Misiona company website.
+
 ## Pages
 
 - `index.html` — studio and game landing page
