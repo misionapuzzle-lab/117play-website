@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 88" role="img" aria-labelledby="title desc">
-  <title id="title">117Play</title><desc id="desc">A vintage postage stamp with the 117Play wordmark.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 88" role="img" aria-labelledby="title">
+  <title id="title">117Play</title>
   <g transform="translate(4 4)"><rect x="1" y="1" width="78" height="78" rx="15" fill="#153c28"/><rect x="7" y="7" width="66" height="66" rx="11" fill="none" stroke="#f7edcf" stroke-width="1.5" stroke-dasharray="2 3"/><text x="40" y="48" text-anchor="middle" fill="#fff8e7" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" letter-spacing="-2">117</text><path d="M40 55c-3-4-9 0 0 8 9-8 3-12 0-8Z" fill="#c87859"/></g>
-  <text x="101" y="58" fill="#153c28" font-family="Georgia, 'Times New Roman', serif" font-size="47" font-weight="700" letter-spacing="-2">117</text><text x="190" y="57" fill="#862e2b" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" letter-spacing="5">PLAY</text><path d="M103 70h267" stroke="#d3ae69" stroke-width="1"/>
+  <text x="101" y="59" fill="#862e2b" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" letter-spacing="7">PLAY</text><path d="M103 70h190" stroke="#d3ae69" stroke-width="1"/>
 </svg>
