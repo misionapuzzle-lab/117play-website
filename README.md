@@ -2,7 +2,7 @@
 
 Static company and product website for 117PLAY LIMITED and Postcard Solitaire.
 
-The 117Play stamp logo is a proposed company identity created for the website and software avatars. This repository and site are separate from the Misiona company website.
+The 117Play geometric game logo is designed for a broad mobile games studio and can be used for website branding and software avatars. This repository and site are separate from the Misiona company website.
 
 ## Pages
 
@@ -18,4 +18,4 @@ The GitHub Actions workflow deploys the repository root to GitHub Pages when cha
 - `assets/117play-logo-light.svg`: light wordmark for dark backgrounds.
 - `assets/117play-mark.svg`: compact stamp icon and favicon.
 
-The identity combines a postage-stamp frame, forest green, warm paper, and a small heart accent inspired by the postcard solitaire art.
+The identity uses a midnight-blue app tile with four universal game-control shapes and a clear 117Play wordmark, independent of any single game title.
