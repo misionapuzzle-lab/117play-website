@@ -1,6 +1,6 @@
 # 117Play website
 
-Static company and product website for 117PLAY LIMITED. The current product spotlight is Postcard Solitaire, presented through gameplay, daily challenge, tutorial, and Bird Journal screens.
+Static company and product website for 117PLAY LIMITED. The current product spotlight is Birdwatch Solitaire, presented through gameplay, daily challenge, tutorial, and Bird Journal screens.
 
 The 117Play geometric game logo is designed for a broad mobile games studio and can be used for website branding and software avatars. This repository and site are separate from the Misiona company website.
 
